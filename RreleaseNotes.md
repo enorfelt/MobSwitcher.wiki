@@ -1,2 +1,2 @@
-- 1.0.0
-First major release
+- 1.1.0 Added ability to set local settings per git repo `mob config -help`
+- 1.0.0 First major release
