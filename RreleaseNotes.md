@@ -1,3 +1,4 @@
+- 1.2.1 Fixed show next when "nexting". Fixed diff log message. Fixed a more noticable notification when time is up
 - 1.2.0 Added ability to use pull request from mob branch when `mob done`. Enable it by `mob config set UsePullRequest true`
 - 1.1.0 Added ability to set local settings per git repo `mob config -help`
 - 1.0.0 First major release
