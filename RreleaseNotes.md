@@ -1,3 +1,4 @@
+- 1.3.1 FIX: Cannot use toast on new install on Windows. Now shows a toast when installed via Choco.
 - 1.3.0
 OBS Please first uninstall previouse version before install OBS
 
