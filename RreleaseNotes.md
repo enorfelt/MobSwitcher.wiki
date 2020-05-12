@@ -1,4 +1,6 @@
-- 1.3.3: Fixed typo on env variable prefix
+- 1.3.3 Fixed typo on env variable prefix
+- 1.3.2 Minfor fix for keep local changes
+FIrst checkout master branch when purgning start
 - 1.3.1 FIX: Cannot use toast on new install on Windows. Now shows a toast when installed via Choco.
 - 1.3.0
 OBS Please first uninstall previouse version before install OBS
